@@ -89,28 +89,28 @@ public class ProgrammaTelevisivo {
 		boolean ancora = true;
 		
 		do {
-			if ((mese == 1 ||
-				mese == 3 ||
-				mese == 5 ||
-				mese == 7 ||
-				mese == 8 ||
-				mese == 10||
-				mese == 12) &&
+			if ((getMeseRegistrazione() == 1 ||
+				 getMeseRegistrazione()  == 3 ||
+				 getMeseRegistrazione()  == 5 ||
+				 getMeseRegistrazione() == 7 ||
+				 getMeseRegistrazione()  == 8 ||
+				 getMeseRegistrazione()  == 10||
+				 getMeseRegistrazione()  == 12) &&
 				giorno >= 1 && giorno <=31) {
 				
 				this.giorno = giorno;
 				ancora = false;
 				
-			} else if ((mese == 4 ||
-					   mese == 6 ||
-					   mese == 9 ||
-					   mese == 11) &&
+			} else if ((getMeseRegistrazione()  == 4 ||
+					    getMeseRegistrazione()  == 6 ||
+						getMeseRegistrazione()  == 9 ||
+						getMeseRegistrazione()  == 11) &&
 					   giorno >=1 && giorno <= 30) {
 			
 					this.giorno = giorno;
 					ancora = false;
 					
-			} else if (mese == 2 && giorno >=1 && giorno <=28) {
+			} else if (getMeseRegistrazione() == 2 && giorno >=1 && giorno <=28) {
 				
 				this.giorno = giorno;
 				ancora = false;	
